@@ -6,11 +6,11 @@
   <a href="https://github.com/SaifDevAI?tab=repositories"><strong>All repositories</strong></a>
 </p>
 
-## Hi, I’m Saif
+## ![Hi, I’m Saif](./sections/about.svg)
 
 I’m a **Junior AI Developer** studying **Artificial Intelligence at Air University, Islamabad**. I’m looking for a junior role where I can build voice agents, search systems, and Python APIs.
 
-## Experience
+## ![Experience](./sections/experience.svg)
 
 ### Devsinc · AI Intern
 *July – August 2026*
@@ -25,7 +25,7 @@ I’m a **Junior AI Developer** studying **Artificial Intelligence at Air Univer
 - Combined LiveKit, WebRTC, and GPT-4o-mini to answer callers’ questions using clinic information. Connected Cal.com for scheduling and built a React dashboard for monitoring calls.
 - Worked on Sonolynx, an ultrasound reporting system. Built a side-by-side DICOM viewer and a dictation workflow that turned spoken measurements into structured worksheet entries.
 
-## Selected public projects
+## ![Selected public projects](./sections/projects.svg)
 
 | Project | What you can do |
 | :--- | :--- |
@@ -47,7 +47,7 @@ I’m a **Junior AI Developer** studying **Artificial Intelligence at Air Univer
 
 </details>
 
-## Tools I use
+## ![Tools I use](./sections/tools.svg)
 
 | Area | Technologies |
 | --- | --- |
@@ -68,7 +68,7 @@ I’m a **Junior AI Developer** studying **Artificial Intelligence at Air Univer
 
 </details>
 
-## My GitHub activity
+## ![My GitHub activity](./sections/activity.svg)
 
 [![Animated contribution calendar and monthly totals for the past year](./activity.svg)](https://github.com/SaifDevAI?tab=overview#year-list-container)
 
@@ -79,7 +79,7 @@ Each square represents a day. Dark squares mark quiet days, and mint squares mar
 
 </details>
 
-## A closer look
+## ![A closer look](./sections/details.svg)
 
 <details>
 <summary><strong>How does the Urdu voice agent turn speech into a booking?</strong></summary>

@@ -47,12 +47,12 @@ total = sum(months.values())
 active = sum(n > 0 for _, _, n in days)
 best = max(n for _, _, n in days)
 print(start, end, total, active, best)
-colors = ['#272742','#54417f','#9273db','#e78fc8','#64eed7']
+colors = ['#272742','#54417f','#BAA1FF','#FC84BD','#73E8E2']
 svg = [f"""<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="432" viewBox="0 0 1000 432">
 <title>{total} contributions across {active} days from {start} to {end}</title>
 <style>
-text{{font-family:Arial,sans-serif;fill:#eceaff}}
-.small{{font:14px monospace;fill:#bbb8da}}
+text{{font-family:Arial,sans-serif;fill:#FAF9FF}}
+.small{{font:14px monospace;fill:#C8CBF0}}
 .num{{font-size:32px;font-weight:bold}}
 .trail{{transform:translateX(-160px)}}
 @media (prefers-reduced-motion:no-preference){{
@@ -63,8 +63,8 @@ text{{font-family:Arial,sans-serif;fill:#eceaff}}
 }}
 </style>
 <defs>
-<linearGradient id="night" x2="1" y2=".5"><stop stop-color="#0C1021"/><stop offset="1" stop-color="#24163D"/></linearGradient>
-<linearGradient id="glow"><stop stop-color="#6afce0" stop-opacity="0"/><stop offset="1" stop-color="#6afce0" stop-opacity=".22"/></linearGradient>
+<linearGradient id="night" x2="1" y2=".4"><stop stop-color="#0C1021"/><stop offset="1" stop-color="#24163D"/></linearGradient>
+<linearGradient id="glow"><stop stop-color="#73E8E2" stop-opacity="0"/><stop offset="1" stop-color="#73E8E2" stop-opacity=".22"/></linearGradient>
 <clipPath id="grid"><rect x="70" y="118" width="901" height="119"/></clipPath>
 </defs>
 <rect width="1000" height="432" rx="20" fill="url(#night)"/>"""]
@@ -81,12 +81,12 @@ for i,(day,level,n) in enumerate(days):
         add(f'<text x="{x}" y="104" class="small">{day:%b}</text>')
         last=x
     add(f'<rect x="{x}" y="{y}" width="14" height="14" rx="4" fill="{colors[level]}"/>')
-add('<g clip-path="url(#grid)"><g class="trail"><rect x="0" y="118" width="122" height="119" fill="url(#glow)"/><rect x="122" y="118" width="2" height="119" fill="#93ffed"/></g></g>')
+add('<g clip-path="url(#grid)"><g class="trail"><rect x="0" y="118" width="122" height="119" fill="url(#glow)"/><rect x="122" y="118" width="2" height="119" fill="#73E8E2"/></g></g>')
 add('<text x="32" y="277" class="small">CONTRIBUTIONS BY MONTH</text><text x="966" y="277" text-anchor="end" class="small">First and last months may be partial</text>')
 for i,(month,n) in enumerate(months.items()):
     x=round(32+(i+.5)*936/len(months))
     h=max(2,round(72*n/max(1,max(months.values()))))
-    color = '#64eed7' if n==max(months.values()) else '#b19aef' if n else '#545071'
+    color = '#73E8E2' if n==max(months.values()) else '#BAA1FF' if n else '#545071'
     add(f'<rect class="bar" style="animation-delay:{i*.1:.1f}s" x="{x-20}" y="{382-h}" width="40" height="{h}" rx="{min(5,h//2)}" fill="{color}"/>')
     add(f'<text x="{x}" y="{373-h}" text-anchor="middle" font-size="14">{n}</text><text x="{x}" y="406" text-anchor="middle" class="small">{month}</text>')
 add('</svg>')
