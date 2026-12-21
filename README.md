@@ -12,6 +12,17 @@ I build web apps that let people work with AI through speech, photos, and docume
 
 I work mostly with **Python, FastAPI, React, and MongoDB**. I also use **C++** to explore how search algorithms behave behind the scenes.
 
+## My GitHub activity
+
+[![Animated contribution calendar and monthly totals for the past year](./activity.svg)](https://github.com/SaifDevAI?tab=overview#year-list-container)
+
+<details>
+<summary>How to read the chart</summary>
+
+Each square represents a day. Dark squares mark quiet days, and mint squares mark the busiest ones. The bars below show monthly totals. The chart refreshes every Monday from my public GitHub calendar.
+
+</details>
+
 ## Selected projects
 
 | Project | What you can do |
