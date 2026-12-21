@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="228" viewBox="0 0 1000 228">
+
+<defs><linearGradient id="bg" x2="1" y2=".4"><stop stop-color="#0C1021"/><stop offset="1" stop-color="#24163D"/></linearGradient><linearGradient id="wave" gradientUnits="userSpaceOnUse" x1="665" x2="950"><stop stop-color="#FC84BD"/><stop offset=".5" stop-color="#BAA1FF"/><stop offset="1" stop-color="#73E8E2"/></linearGradient></defs>
+<style>
+@media (prefers-reduced-motion:no-preference){
+.pulse rect{transform-box:fill-box;transform-origin:center;animation:beat 2.8s linear infinite}
+@keyframes beat{50%{transform:scaleY(.35)}}
+}
+</style>
+<rect width="1000" height="228" rx="16" fill="url(#bg)"/>
+<title>My role covered the full-stack application, the processing pipeline, and voice integration. The team used ElevenLabs for voice and Gemini to interpret booking requests. The project connects a Next.js interface to FastAPI, Express, and MongoDB. Explore the repository ↗</title><style>
+text{font-family:Arial,sans-serif}
+@media(prefers-reduced-motion:no-preference){
+.ring{transform-box:fill-box;transform-origin:center;animation:ripple 3s ease-out infinite}
+@keyframes ripple{0%{transform:scale(.6);opacity:.9}80%,100%{transform:scale(1.7);opacity:0}}
+.arrow{animation:slide 3s ease-in-out infinite}
+@keyframes slide{50%{transform:translate(5px,-5px)}}
+#typing{animation:type 10s steps(39,end) infinite}
+@keyframes type{0%{width:0}38%,94%{width:670px}100%{width:0}}
+}
+</style><text x="36" y="46" font-size="22" fill="#E5E3F8" font-weight="400" >My role covered the full-stack application, the processing pipeline, and</text><text x="36" y="78" font-size="22" fill="#E5E3F8" font-weight="400" >voice integration. The team used ElevenLabs for voice and Gemini to</text><text x="36" y="110" font-size="22" fill="#E5E3F8" font-weight="400" >interpret booking requests. The project connects a Next.js interface to</text><text x="36" y="142" font-size="22" fill="#E5E3F8" font-weight="400" >FastAPI, Express, and MongoDB.</text><text x="36" y="192" font-size="22" fill="#73E8E2" font-weight="600" >Explore the repository ↗</text></svg>

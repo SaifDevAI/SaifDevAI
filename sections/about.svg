@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="88" viewBox="0 0 1000 88">
-<title>Hi, I’m Saif</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="235" viewBox="0 0 1000 235">
+
 <defs><linearGradient id="bg" x2="1" y2=".4"><stop stop-color="#0C1021"/><stop offset="1" stop-color="#24163D"/></linearGradient><linearGradient id="wave" gradientUnits="userSpaceOnUse" x1="665" x2="950"><stop stop-color="#FC84BD"/><stop offset=".5" stop-color="#BAA1FF"/><stop offset="1" stop-color="#73E8E2"/></linearGradient></defs>
 <style>
 @media (prefers-reduced-motion:no-preference){
@@ -7,8 +7,18 @@
 @keyframes beat{50%{transform:scaleY(.35)}}
 }
 </style>
-<rect width="1000" height="88" rx="16" fill="url(#bg)"/>
-<text x="32" y="52" font-family="monospace" font-size="21" fill="#FC84BD">01</text>
+<rect width="1000" height="235" rx="16" fill="url(#bg)"/>
+<title>Hi, I’m Saif — I study Artificial Intelligence at Air University, Islamabad. I’m looking for a junior AI developer role building voice agents and search tools. &gt; Python  /  Voice AI  /  RAG  /  FastAPI</title><style>
+text{font-family:Arial,sans-serif}
+@media(prefers-reduced-motion:no-preference){
+.ring{transform-box:fill-box;transform-origin:center;animation:ripple 3s ease-out infinite}
+@keyframes ripple{0%{transform:scale(.6);opacity:.9}80%,100%{transform:scale(1.7);opacity:0}}
+.arrow{animation:slide 3s ease-in-out infinite}
+@keyframes slide{50%{transform:translate(5px,-5px)}}
+#typing{animation:type 10s steps(39,end) infinite}
+@keyframes type{0%{width:0}38%,94%{width:670px}100%{width:0}}
+}
+</style><text x="38" y="118" font-size="26" fill="#E5E3F8" font-weight="400" >I study Artificial Intelligence at Air University, Islamabad.</text><text x="38" y="157" font-size="23" fill="#E5E3F8" font-weight="400" >I’m looking for a junior AI developer role building voice agents and search tools.</text><clipPath id="clip"><rect id="typing" x="38" y="168" width="670" height="56"/></clipPath><text x="38" y="206" font-size="25" fill="#73E8E2" font-weight="500" style="font-family:monospace" clip-path="url(#clip)">&gt; Python  /  Voice AI  /  RAG  /  FastAPI</text><text x="32" y="52" font-family="monospace" font-size="21" fill="#FC84BD">01</text>
 <path d="M78 28V60" stroke="#BAA1FF" opacity=".55"/>
 <text x="104" y="55" font-family="Arial,sans-serif" font-weight="700" font-size="32" fill="#FAF9FF">Hi, I’m Saif</text>
 <g transform="translate(140 -16) scale(.86 .5)"><g class="pulse">

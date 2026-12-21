@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="88" viewBox="0 0 1000 88">
-<title>Experience</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="725" viewBox="0 0 1000 725">
+
 <defs><linearGradient id="bg" x2="1" y2=".4"><stop stop-color="#0C1021"/><stop offset="1" stop-color="#24163D"/></linearGradient><linearGradient id="wave" gradientUnits="userSpaceOnUse" x1="665" x2="950"><stop stop-color="#FC84BD"/><stop offset=".5" stop-color="#BAA1FF"/><stop offset="1" stop-color="#73E8E2"/></linearGradient></defs>
 <style>
 @media (prefers-reduced-motion:no-preference){
@@ -7,8 +7,18 @@
 @keyframes beat{50%{transform:scaleY(.35)}}
 }
 </style>
-<rect width="1000" height="88" rx="16" fill="url(#bg)"/>
-<text x="32" y="52" font-family="monospace" font-size="21" fill="#FC84BD">02</text>
+<rect width="1000" height="725" rx="16" fill="url(#bg)"/>
+<title>Experience — Devsinc · AI Intern July – August 2026 Built a FastAPI service that extracted equipment, location, error codes, and urgency from maintenance reports. It ranked available technicians using skill embeddings in PostgreSQL with pgvector. Built a retrieval-augmented generation (RAG) assistant that searched manuals for four types of equipment. Added audio transcription with Groq Whisper. Wrote 17 unit and integration tests covering authentication and protected endpoints. Bricklix · AI Intern March – May 2026 Combined LiveKit, WebRTC, and GPT-4o-mini to answer callers’ questions using clinic information. Connected Cal.com for scheduling and built a React dashboard for monitoring calls. Worked on Sonolynx, an ultrasound reporting system. Built a side-by-side DICOM viewer and a dictation workflow that turned spoken measurements into structured worksheet entries.</title><style>
+text{font-family:Arial,sans-serif}
+@media(prefers-reduced-motion:no-preference){
+.ring{transform-box:fill-box;transform-origin:center;animation:ripple 3s ease-out infinite}
+@keyframes ripple{0%{transform:scale(.6);opacity:.9}80%,100%{transform:scale(1.7);opacity:0}}
+.arrow{animation:slide 3s ease-in-out infinite}
+@keyframes slide{50%{transform:translate(5px,-5px)}}
+#typing{animation:type 10s steps(39,end) infinite}
+@keyframes type{0%{width:0}38%,94%{width:670px}100%{width:0}}
+}
+</style><path d="M48 120V470" stroke="#54417F" stroke-width="2"/><circle cx="48" cy="115" r="6" fill="#73E8E2"/><circle class="ring" cx="48" cy="115" r="11" fill="none" stroke="#73E8E2"/><text x="82" y="124" font-size="29" fill="#FAF9FF" font-weight="700" >Devsinc · AI Intern</text><text x="958" y="124" font-size="21" fill="#FC84BD" font-weight="500" text-anchor="end">July – August 2026</text><text x="82" y="166" font-size="22" fill="#E5E3F8" font-weight="400" >Built a FastAPI service that extracted equipment, location, error codes,</text><text x="82" y="196" font-size="22" fill="#E5E3F8" font-weight="400" >and urgency from maintenance reports. It ranked available technicians using</text><text x="82" y="226" font-size="22" fill="#E5E3F8" font-weight="400" >skill embeddings in PostgreSQL with pgvector.</text><text x="82" y="271" font-size="22" fill="#E5E3F8" font-weight="400" >Built a retrieval-augmented generation (RAG) assistant that searched</text><text x="82" y="301" font-size="22" fill="#E5E3F8" font-weight="400" >manuals for four types of equipment. Added audio transcription with Groq</text><text x="82" y="331" font-size="22" fill="#E5E3F8" font-weight="400" >Whisper.</text><text x="82" y="376" font-size="22" fill="#E5E3F8" font-weight="400" >Wrote 17 unit and integration tests covering authentication and protected</text><text x="82" y="406" font-size="22" fill="#E5E3F8" font-weight="400" >endpoints.</text><circle cx="48" cy="470" r="6" fill="#73E8E2"/><circle class="ring" cx="48" cy="470" r="11" fill="none" stroke="#73E8E2"/><text x="82" y="479" font-size="29" fill="#FAF9FF" font-weight="700" >Bricklix · AI Intern</text><text x="958" y="479" font-size="21" fill="#FC84BD" font-weight="500" text-anchor="end">March – May 2026</text><text x="82" y="521" font-size="22" fill="#E5E3F8" font-weight="400" >Combined LiveKit, WebRTC, and GPT-4o-mini to answer callers’ questions</text><text x="82" y="551" font-size="22" fill="#E5E3F8" font-weight="400" >using clinic information. Connected Cal.com for scheduling and built a</text><text x="82" y="581" font-size="22" fill="#E5E3F8" font-weight="400" >React dashboard for monitoring calls.</text><text x="82" y="626" font-size="22" fill="#E5E3F8" font-weight="400" >Worked on Sonolynx, an ultrasound reporting system. Built a side-by-side</text><text x="82" y="656" font-size="22" fill="#E5E3F8" font-weight="400" >DICOM viewer and a dictation workflow that turned spoken measurements into</text><text x="82" y="686" font-size="22" fill="#E5E3F8" font-weight="400" >structured worksheet entries.</text><text x="32" y="52" font-family="monospace" font-size="21" fill="#FC84BD">02</text>
 <path d="M78 28V60" stroke="#BAA1FF" opacity=".55"/>
 <text x="104" y="55" font-family="Arial,sans-serif" font-weight="700" font-size="32" fill="#FAF9FF">Experience</text>
 <g transform="translate(140 -16) scale(.86 .5)"><g class="pulse">

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="267" viewBox="0 0 1000 267">
+
+<defs><linearGradient id="bg" x2="1" y2=".4"><stop stop-color="#0C1021"/><stop offset="1" stop-color="#24163D"/></linearGradient><linearGradient id="wave" gradientUnits="userSpaceOnUse" x1="665" x2="950"><stop stop-color="#FC84BD"/><stop offset=".5" stop-color="#BAA1FF"/><stop offset="1" stop-color="#73E8E2"/></linearGradient></defs>
+<style>
+@media (prefers-reduced-motion:no-preference){
+.pulse rect{transform-box:fill-box;transform-origin:center;animation:beat 2.8s linear infinite}
+@keyframes beat{50%{transform:scaleY(.35)}}
+}
+</style>
+<rect width="1000" height="267" rx="16" fill="url(#bg)"/>
+<title>BS Artificial Intelligence · Air University, Islamabad September 2024 – present Fundamentals of Generative AI — LUMS Generative AI — AKTI Rawalpindi Android App Development (Java and Kotlin) — NAVTTC Introduction to Artificial Intelligence — Air University</title><style>
+text{font-family:Arial,sans-serif}
+@media(prefers-reduced-motion:no-preference){
+.ring{transform-box:fill-box;transform-origin:center;animation:ripple 3s ease-out infinite}
+@keyframes ripple{0%{transform:scale(.6);opacity:.9}80%,100%{transform:scale(1.7);opacity:0}}
+.arrow{animation:slide 3s ease-in-out infinite}
+@keyframes slide{50%{transform:translate(5px,-5px)}}
+#typing{animation:type 10s steps(39,end) infinite}
+@keyframes type{0%{width:0}38%,94%{width:670px}100%{width:0}}
+}
+</style><text x="38" y="48" font-size="26" fill="#BAA1FF" font-weight="700" >BS Artificial Intelligence · Air University, Islamabad</text><text x="38" y="84" font-size="21" fill="#FC84BD" font-weight="400" >September 2024 – present</text><text x="38" y="132" font-size="22" fill="#E5E3F8" font-weight="400" >Fundamentals of Generative AI — LUMS</text><text x="38" y="166" font-size="22" fill="#E5E3F8" font-weight="400" >Generative AI — AKTI Rawalpindi</text><text x="38" y="200" font-size="22" fill="#E5E3F8" font-weight="400" >Android App Development (Java and Kotlin) — NAVTTC</text><text x="38" y="234" font-size="22" fill="#E5E3F8" font-weight="400" >Introduction to Artificial Intelligence — Air University</text></svg>
