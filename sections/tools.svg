@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="470" viewBox="0 0 1000 470">
-
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="88" viewBox="0 0 1000 88">
+<title>Tools I use</title>
 <defs><linearGradient id="bg" x2="1" y2=".4"><stop stop-color="#0C1021"/><stop offset="1" stop-color="#24163D"/></linearGradient><linearGradient id="wave" gradientUnits="userSpaceOnUse" x1="665" x2="950"><stop stop-color="#FC84BD"/><stop offset=".5" stop-color="#BAA1FF"/><stop offset="1" stop-color="#73E8E2"/></linearGradient></defs>
 <style>
 @media (prefers-reduced-motion:no-preference){
@@ -7,18 +7,8 @@
 @keyframes beat{50%{transform:scaleY(.35)}}
 }
 </style>
-<rect width="1000" height="470" rx="16" fill="url(#bg)"/>
-<title>Tools I use — Machine learning and NLP Python, scikit-learn, pandas, TF-IDF, embeddings Voice and generative AI OpenAI, Groq, Gemini, LiveKit, Whisper, n8n APIs and data FastAPI, Flask, Pydantic, pytest, SQL, PostgreSQL, pgvector, Supabase, MongoDB Web and systems TypeScript, JavaScript, React, Next.js, Tailwind CSS, C++</title><style>
-text{font-family:Arial,sans-serif}
-@media(prefers-reduced-motion:no-preference){
-.ring{transform-box:fill-box;transform-origin:center;animation:ripple 3s ease-out infinite}
-@keyframes ripple{0%{transform:scale(.6);opacity:.9}80%,100%{transform:scale(1.7);opacity:0}}
-.arrow{animation:slide 3s ease-in-out infinite}
-@keyframes slide{50%{transform:translate(5px,-5px)}}
-#typing{animation:type 10s steps(39,end) infinite}
-@keyframes type{0%{width:0}38%,94%{width:670px}100%{width:0}}
-}
-</style><circle cx="48" cy="107" r="6" fill="#73E8E2"/><circle class="ring" cx="48" cy="107" r="11" fill="none" stroke="#73E8E2"/><text x="82" y="115" font-size="24" fill="#BAA1FF" font-weight="700" >Machine learning and NLP</text><text x="82" y="148" font-size="22" fill="#E5E3F8" font-weight="400" >Python, scikit-learn, pandas, TF-IDF, embeddings</text><circle cx="48" cy="190" r="6" fill="#73E8E2"/><circle class="ring" cx="48" cy="190" r="11" fill="none" stroke="#73E8E2"/><text x="82" y="198" font-size="24" fill="#BAA1FF" font-weight="700" >Voice and generative AI</text><text x="82" y="231" font-size="22" fill="#E5E3F8" font-weight="400" >OpenAI, Groq, Gemini, LiveKit, Whisper, n8n</text><circle cx="48" cy="273" r="6" fill="#73E8E2"/><circle class="ring" cx="48" cy="273" r="11" fill="none" stroke="#73E8E2"/><text x="82" y="281" font-size="24" fill="#BAA1FF" font-weight="700" >APIs and data</text><text x="82" y="314" font-size="22" fill="#E5E3F8" font-weight="400" >FastAPI, Flask, Pydantic, pytest, SQL, PostgreSQL, pgvector, Supabase,</text><text x="82" y="347" font-size="22" fill="#E5E3F8" font-weight="400" >MongoDB</text><circle cx="48" cy="389" r="6" fill="#73E8E2"/><circle class="ring" cx="48" cy="389" r="11" fill="none" stroke="#73E8E2"/><text x="82" y="397" font-size="24" fill="#BAA1FF" font-weight="700" >Web and systems</text><text x="82" y="430" font-size="22" fill="#E5E3F8" font-weight="400" >TypeScript, JavaScript, React, Next.js, Tailwind CSS, C++</text><text x="32" y="52" font-family="monospace" font-size="21" fill="#FC84BD">04</text>
+<rect width="1000" height="88" rx="16" fill="url(#bg)"/>
+<text x="32" y="52" font-family="monospace" font-size="21" fill="#FC84BD">04</text>
 <path d="M78 28V60" stroke="#BAA1FF" opacity=".55"/>
 <text x="104" y="55" font-family="Arial,sans-serif" font-weight="700" font-size="32" fill="#FAF9FF">Tools I use</text>
 <g transform="translate(140 -16) scale(.86 .5)"><g class="pulse">
