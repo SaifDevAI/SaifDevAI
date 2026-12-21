@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 240" width="1000" height="240">
-<title>Muhammad Saif ur Rehman — AI and full-stack development</title>
+<title>Muhammad Saif ur Rehman — Junior AI Developer</title>
 <defs><linearGradient id="bg" x2="1" y2=".4"><stop stop-color="#0C1021"/><stop offset="1" stop-color="#24163D"/></linearGradient><linearGradient id="wave" gradientUnits="userSpaceOnUse" x1="665" x2="950"><stop stop-color="#FC84BD"/><stop offset=".5" stop-color="#BAA1FF"/><stop offset="1" stop-color="#73E8E2"/></linearGradient></defs>
 <rect width="1000" height="240" rx="20" fill="url(#bg)"/>
-<g font-family="Consolas,monospace" font-size="15" letter-spacing="3"><text x="46" y="60" fill="#FCA0D2">@SAIFDEVAI</text><text x="46" y="186" fill="#C8CBF0">AI  /  FULL-STACK DEVELOPMENT</text></g>
+<g font-family="Consolas,monospace" font-size="15" letter-spacing="3"><text x="46" y="60" fill="#FCA0D2">@SAIFDEVAI</text><text x="46" y="186" fill="#C8CBF0">JUNIOR AI DEVELOPER</text></g>
 <text x="43" y="132" font-family="Arial,sans-serif" font-weight="700" font-size="46" letter-spacing="-1.6" fill="#FAF9FF">Muhammad Saif ur Rehman</text>
 <rect x="666" y="115" width="4" height="10" rx="2" fill="url(#wave)" opacity="0.55"><animate attributeName="height" values="10;3.5;10" begin="-0s" dur="2.8s" repeatCount="indefinite"/><animate attributeName="y" values="115;118.25;115" begin="-0s" dur="2.8s" repeatCount="indefinite"/></rect>
 <rect x="673" y="114.5" width="4" height="11" rx="2" fill="url(#wave)" opacity="0.5820155466931396"><animate attributeName="height" values="11;3.8499999999999996;11" begin="-0.09s" dur="2.8s" repeatCount="indefinite"/><animate attributeName="y" values="114.5;118.075;114.5" begin="-0.09s" dur="2.8s" repeatCount="indefinite"/></rect>

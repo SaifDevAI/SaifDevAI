@@ -1,4 +1,4 @@
-[![Muhammad Saif ur Rehman · AI and full-stack development](./banner.svg)](https://my-portfolio-website-saif-dev-ai.vercel.app)
+[![Muhammad Saif ur Rehman · Junior AI Developer](./banner.svg)](https://my-portfolio-website-saif-dev-ai.vercel.app)
 
 <p align="center">
   <a href="https://www.linkedin.com/in/msaifurrehman1/"><strong>LinkedIn</strong></a> &nbsp; · &nbsp;
@@ -8,9 +8,65 @@
 
 ## Hi, I’m Saif
 
-I build web apps that let people work with AI through speech, photos, and documents. My favorite part is connecting a model to an interface someone can actually use, whether that means booking an appointment in Urdu or turning a food photo into a meal log.
+I’m a **Junior AI Developer** studying **Artificial Intelligence at Air University, Islamabad**. I’m looking for a junior role where I can build voice agents, search systems, and Python APIs.
 
-I work mostly with **Python, FastAPI, React, and MongoDB**. I also use **C++** to explore how search algorithms behave behind the scenes.
+## Experience
+
+### Devsinc · AI Intern
+*July – August 2026*
+
+- Built a FastAPI service that extracted equipment, location, error codes, and urgency from maintenance reports. It ranked available technicians using skill embeddings in PostgreSQL with pgvector.
+- Built a retrieval-augmented generation (RAG) assistant that searched manuals for four types of equipment. Added audio transcription with Groq Whisper.
+- Wrote 17 unit and integration tests covering authentication and protected endpoints.
+
+### Bricklix · AI Intern
+*March – May 2026*
+
+- Combined LiveKit, WebRTC, and GPT-4o-mini to answer callers’ questions using clinic information. Connected Cal.com for scheduling and built a React dashboard for monitoring calls.
+- Worked on Sonolynx, an ultrasound reporting system. Built a side-by-side DICOM viewer and a dictation workflow that turned spoken measurements into structured worksheet entries.
+
+## Selected public projects
+
+| Project | What you can do |
+| :--- | :--- |
+| [**Urdu Voice Booking Agent**](https://github.com/SaifDevAI/Urdu-Voice-Booking-Agent) | Speak in Urdu to book a clinic or salon appointment. |
+| [**NutriLens**](https://github.com/SaifDevAI/NutriLens-AI-Powered-Food-Recognition-and-Calorie-Tracking-System) | Identify a dish from a photo, adjust the portion, and track estimated calories. |
+| [**Intelligent Document Analyzer**](https://github.com/SaifDevAI/Intelligent-Document-Analyzer-IDA) | Summarize long PDFs while keeping sentences intact across sections. |
+| [**Student Performance Advisor**](https://github.com/SaifDevAI/student-performance-advisor) | Explore a performance prediction and step through a suggested study plan. |
+| [**Sudoku Solver**](https://github.com/SaifDevAI/Sudoku-Backtracking-Engine-Emphasizes-the-DSA-complexity-C-) | Enter a puzzle, catch conflicting numbers, and watch a C++ solver fill the grid. |
+
+<details>
+<summary><strong>More machine learning projects</strong></summary>
+
+| Project | Approach |
+| --- | --- |
+| EEG seizure detection | Compared Random Forest and k-nearest neighbors, focusing on seizure recall and generalization. |
+| Sentiment analysis | Used TF-IDF and logistic regression to classify tweets as positive, neutral, or negative. |
+| Diabetes prediction | Scaled patient features and trained a logistic regression model. |
+| Email spam filtering | Trained a Naive Bayes classifier on preprocessed email text. |
+
+</details>
+
+## Tools I use
+
+| Area | Technologies |
+| --- | --- |
+| Machine learning and NLP | Python, scikit-learn, pandas, TF-IDF, embeddings |
+| Voice and generative AI | OpenAI, Groq, Gemini, LiveKit, Whisper, n8n |
+| APIs and data | FastAPI, Flask, Pydantic, pytest, SQL, PostgreSQL, pgvector, Supabase, MongoDB |
+| Web and systems | TypeScript, JavaScript, React, Next.js, Tailwind CSS, C++ |
+
+<details>
+<summary><strong>Education and certifications</strong></summary>
+
+**BS Artificial Intelligence** · Air University, Islamabad · September 2024 – present
+
+- Fundamentals of Generative AI — LUMS
+- Generative AI — AKTI Rawalpindi
+- Android App Development (Java and Kotlin) — NAVTTC
+- Introduction to Artificial Intelligence — Air University
+
+</details>
 
 ## My GitHub activity
 
@@ -22,16 +78,6 @@ I work mostly with **Python, FastAPI, React, and MongoDB**. I also use **C++** t
 Each square represents a day. Dark squares mark quiet days, and mint squares mark the busiest ones. The bars below show monthly totals. The chart refreshes every Monday from my public GitHub calendar.
 
 </details>
-
-## Selected projects
-
-| Project | What you can do |
-| :--- | :--- |
-| [**Urdu Voice Booking Agent**](https://github.com/SaifDevAI/Urdu-Voice-Booking-Agent) | Speak in Urdu to book a clinic or salon appointment. |
-| [**NutriLens**](https://github.com/SaifDevAI/NutriLens-AI-Powered-Food-Recognition-and-Calorie-Tracking-System) | Identify a dish from a photo, adjust the portion, and track estimated calories. |
-| [**Intelligent Document Analyzer**](https://github.com/SaifDevAI/Intelligent-Document-Analyzer-IDA) | Summarize long PDFs while keeping sentences intact across sections. |
-| [**Student Performance Advisor**](https://github.com/SaifDevAI/student-performance-advisor) | Explore a performance prediction and step through a suggested study plan. |
-| [**Sudoku Solver**](https://github.com/SaifDevAI/Sudoku-Backtracking-Engine-Emphasizes-the-DSA-complexity-C-) | Enter a puzzle, catch conflicting numbers, and watch a C++ solver fill the grid. |
 
 ## A closer look
 
